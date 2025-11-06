@@ -1,0 +1,10 @@
+{% extends 'inventory_app/base.html' %}
+
+{% block content %}
+<h2>Inventory Records 📊</h2>
+<ul>
+{% for inv in inventory %}
+    <li>{{ inv.agent.name }} took {{ inv.quantity }} units of {{ inv.product.name }}</li>
+{% endfor %}
+</ul>
+{% endblock %}

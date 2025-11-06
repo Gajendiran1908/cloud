@@ -1,0 +1,10 @@
+{% extends 'inventory_app/base.html' %}
+
+{% block content %}
+<h2>Agent List 👤</h2>
+<ul>
+{% for agent in agents %}
+    <li>{{ agent.name }} – {{ agent.email }}</li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'inventory_app/base.html' %}
+
+{% block content %}
+<h2>Product List 📦</h2>
+<ul>
+{% for product in products %}
+    <li>{{ product.name }} – {{ product.stock }}</li>
+{% endfor %}
+</ul>
+{% endblock %}
